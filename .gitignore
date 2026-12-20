@@ -1,0 +1,8 @@
+# pdf-merger (pebble-trail) local ignores
+.direnv/
+dist/
+.idea/
+*.swo
+coverage/
+.DS_Store
+*.local

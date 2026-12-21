@@ -1,0 +1,5 @@
+# configured for pdf-merger (pebble-trail)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
